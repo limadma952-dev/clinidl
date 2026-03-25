@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clínica DL| Psicologia</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{box-sizing:border-box}
+
+body{
+margin:0;
+font-family:'Inter',sans-serif;
+background:#f4f7f5;
+color:#2b2b2b;
+line-height:1.8;
+}
+
+p{
+text-align:justify;
+font-size:17px;
+max-width:720px;
+margin-bottom:18px;
+}
+
+/* HEADER */
+
+header{
+background:#1f4d3a;
+color:white;
+padding:28px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+header h1{
+font-family:'Playfair Display',serif;
+font-size:26px;
+margin:0;
+letter-spacing:1px;
+}
+
+nav a{
+color:white;
+margin-left:25px;
+text-decoration:none;
+font-size:15px;
+font-weight:500;
+}
+
+nav a:hover{opacity:.8}
+
+/* HERO */
+
+.hero{
+height:520px;
+background:url("https://images.unsplash.com/photo-1506126613408-eca07ce68773") center/cover no-repeat;
+display:flex;
+align-items:center;
+padding:0 8%;
+}
+
+.hero-box{
+background:rgba(0,0,0,.45);
+color:white;
+padding:45px;
+border-radius:10px;
+max-width:520px;
+}
+
+.hero-box h2{
+font-family:'Playfair Display',serif;
+font-size:42px;
+margin-top:0;
+}
+
+.hero-box p{
+color#white;
+}
+
+/* SECTIONS */
+
+section{
+padding:100px 8%;
+}
+
+.container{
+max-width:1050px;
+margin:auto;
+}
+
+h2{
+font-family:'Playfair Display',serif;
+font-size:36px;
+margin-top:0;
+margin-bottom:35px;
+color:#1f4d3a;
+text-align:center;
+}
+
+.grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:60px;
+align-items:center;
+}
+
+/* FOTO */
+
+.foto img{
+max-width:380px;
+width:100%;
+border-radius:12px;
+box-shadow:0 15px 35px rgba(0,0,0,.15);
+}
+
+/* CARDS */
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:30px;
+margin-top:40px;
+}
+
+.card{
+background:white;
+padding:40px;
+border-radius:12px;
+box-shadow:0 12px 30px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-6px);
+}
+
+.card h3{
+margin-top:0;
+color:#1f4d3a;
+font-size:20px;
+}
+
+/* CTA */
+
+.cta{
+background:#1f4d3a;
+color:white;
+text-align:center;
+padding:100px 20px;
+}
+
+.cta h2{color:white}
+
+.cta p{
+margin:auto;
+text-align:center;
+}
+
+.cta button{
+margin-top:25px;
+padding:16px 40px;
+font-size:17px;
+font-weight:500;
+border:none;
+border-radius:6px;
+background:#4CAF7D;
+color:white;
+cursor:pointer;
+letter-spacing:.5px;
+}
+
+.cta button:hover{opacity:.9}
+
+/* FOOTER */
+
+footer{
+background:#0f2e23;
+color:#cfe0d9;
+padding:60px 8%;
+text-align:center;
+}
+
+footer p{margin:6px 0;text-align:center}
+
+/* RESPONSIVO */
+
+@media(max-width:900px){
+
+.grid{grid-template-columns:1fr}
+
+.hero{height:420px}
+
+.hero-box h2{font-size:30px}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Clínica D&L</h1>
+
+<nav>
+<a href="#sobre">Sobre</a>
+<a href="#formacao">Formação</a>
+<a href="#publico">Público</a>
+<a href="#abordagens">Abordagens</a>
+<a href="#faq">Dúvidas</a>
+<a href="#contato">Contato</a>
+</nav>
+</header>
+
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="hero-box">
+
+<h2>Cuidado psicológico com escuta, ética e sensibilidade</h2>
+
+<p>
+A psicoterapia é um espaço de acolhimento, reflexão e transformação emocional. O acompanhamento psicológico possibilita compreender sentimentos, enfrentar desafios e desenvolver novas formas de viver e se relacionar.
+</p>
+
+</div>
+
+</section>
+
+
+<!-- SOBRE -->
+
+<section id="sobre">
+
+<div class="container grid">
+
+<div class="foto">
+<img src="SUA-FOTO-AQUI.jpg" alt="Psicóloga Damaris Lima">
+</div>
+
+<div>
+
+<h2>Sobre a psicóloga</h2>
+
+<p>
+A prática clínica é dedicada ao cuidado da saúde emocional e ao desenvolvimento do autoconhecimento. A psicoterapia oferece um espaço seguro onde cada pessoa pode compreender sua história, elaborar sentimentos e construir novos caminhos para sua vida.
+</p>
+
+<p>
+O trabalho clínico integra princípios da psicanálise e da terapia cognitivo comportamental, abordagens reconhecidas na psicologia contemporânea. A escuta profissional permite compreender tanto processos inconscientes quanto padrões de pensamento e comportamento.
+</p>
+
+<p>
+O objetivo do acompanhamento psicológico é promover autonomia emocional, fortalecer recursos internos e ampliar a qualidade das relações e da experiência de vida.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- FORMAÇÃO -->
+
+<section id="formacao">
+
+<div class="container">
+
+<h2>Formação e atuação profissional</h2>
+
+<p>
+Graduação em Psicologia com atuação clínica voltada ao atendimento psicológico individual. A prática profissional é orientada por princípios éticos, escuta qualificada e compromisso com o cuidado da saúde emocional.
+</p>
+
+<p>
+A atuação clínica integra estudos e práticas em Psicanálise e Terapia Cognitivo-Comportamental, abordagens amplamente reconhecidas na psicologia contemporânea.
+</p>
+
+<p>
+CRP: (inserir número do registro profissional).
+</p>
+
+</div>
+
+</section>
+
+
+<!-- PUBLICO -->
+
+<section id="publico">
+
+<div class="container">
+
+<h2>Público atendido</h2>
+
+<p style="margin:auto;text-align:center;max-width:750px">
+Cada fase da vida apresenta desafios emocionais específicos. O acompanhamento psicológico é adaptado às necessidades de cada pessoa, respeitando sua história e seu momento de vida.
+</p>
+
+<div class="cards">
+
+<div class="card">
+<h3>Adolescentes</h3>
+<p>
+A adolescência envolve transformações emocionais intensas, construção de identidade e desafios nas relações familiares e sociais. A psicoterapia auxilia no desenvolvimento da autoestima e na compreensão dos sentimentos.
+</p>
+</div>
+
+<div class="card">
+<h3>Adultos</h3>
+<p>
+O atendimento clínico para adultos aborda questões como ansiedade, estresse, relacionamentos, decisões profissionais, crises pessoais e desenvolvimento emocional.
+</p>
+</div>
+
+<div class="card">
+<h3>Idosos</h3>
+<p>
+O envelhecimento envolve mudanças importantes na vida emocional e social. A psicoterapia pode contribuir para o fortalecimento do bem-estar e adaptação às transformações da vida.
+</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ABORDAGENS -->
+
+<section id="abordagens">
+
+<div class="container">
+
+<h2>Abordagens terapêuticas</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Psicanálise</h3>
+<p>
+A psicanálise busca compreender processos inconscientes que influenciam pensamentos, emoções e comportamentos. A escuta clínica permite explorar experiências profundas e elaborar conflitos internos.
+</p>
+</div>
+
+<div class="card">
+<h3>Terapia Cognitivo-Comportamental</h3>
+<p>
+A Terapia Cognitivo-Comportamental trabalha a relação entre pensamentos, emoções e comportamentos, auxiliando na identificação de padrões negativos e no desenvolvimento de estratégias emocionais mais saudáveis.
+</p>
+</div>
+
+<div class="card">
+<h3>Objetivo da psicoterapia</h3>
+<p>
+Promover autoconhecimento, fortalecimento emocional e desenvolvimento de recursos internos para enfrentar dificuldades e ampliar a qualidade de vida.
+</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- FAQ -->
+
+<section id="faq">
+
+<div class="container">
+
+<h2>Dúvidas frequentes</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Como funciona a psicoterapia?</h3>
+<p>
+A psicoterapia ocorre por meio de encontros regulares com o psicólogo, onde o paciente pode falar livremente sobre suas experiências, sentimentos e dificuldades.
+</p>
+</div>
+
+<div class="card">
+<h3>Quanto tempo dura o acompanhamento?</h3>
+<p>
+A duração do processo terapêutico varia de acordo com as necessidades de cada pessoa e os objetivos do tratamento.
+</p>
+</div>
+
+<div class="card">
+<h3>Atendimento online ou presencial?</h3>
+<p>
+O atendimento pode ser realizado presencialmente ou de forma online, garantindo acessibilidade e continuidade do acompanhamento psicológico.
+</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- CONTATO -->
+
+<section class="cta" id="contato">
+
+<h2>Agendamento de consultas</h2>
+
+<p>
+Entre em contato para agendar seu atendimento psicológico.
+</p>
+
+<button onclick="window.open('https://wa.me/5591000000000')">
+Agendar pelo WhatsApp
+</button>
+
+</section>
+
+
+<footer>
+
+<p><strong>Clínica Damaris Lima</strong></p>
+<p>Santarém • Pará</p>
+<p>Email: contato@clinicadamaris.com</p>
+<p>© 2026 Todos os direitos reservados</p>
+
+</footer>
+
+</body>
+</html>
